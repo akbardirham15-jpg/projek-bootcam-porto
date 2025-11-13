@@ -1,7 +1,9 @@
 /* Variabel Warna */
 :root {
-    --primary-color: #ff5722; 
-    --background-dark: #121212; 
+    --primary-color: #8ef0ff; 
+    --background-violet: #7226ff; 
+    --background-dark-crimson: #160078; 
+    --background-dark: #010030; 
     --card-dark: #1e1e1e; 
     --text-light: #ffffff;
     --text-secondary: #aaaaaa;
@@ -320,7 +322,7 @@ section {
 
 .testimonials-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit)(300px, 1fr);
     gap: 25px;
 }
 
@@ -331,6 +333,13 @@ section {
     position: relative;
     border: 1px solid var(--border-color);
 }
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
 
 .client-rating i {
     color: gold;
@@ -365,7 +374,17 @@ section {
     border-radius: 50%;
     background-color: var(--primary-color);
 }
-
+.client-avatar {
+    width: 60px; 
+    height: 60px;
+    overflow: hidden;
+    border-radius: 50%; 
+}
+.client-avatar img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
 .client-info h5 {
     margin: 0;
     font-size: 1em;
